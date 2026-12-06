@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="770" viewBox="0 0 880 770" font-family="Microsoft YaHei, Segoe UI, sans-serif">
+  <title>雀魂牌谱转通用 JSON 转换工具界面示意图</title>
+  <desc>图形界面分为输入牌谱、转换选项、运行日志三个区域，支持 MJAI、天凤、雀魂原生三种输出格式。</desc>
+  <rect x="0" y="0" width="880" height="770" rx="8" fill="#f7f7f7" stroke="#c8c8c8"/>
+
+  <g>
+    <text x="20" y="36" font-size="17" font-weight="bold" fill="#1f1f1f">雀魂牌谱 → 通用 JSON</text>
+    <text x="222" y="35" font-size="11" fill="#666">三种格式 · 纯离线转换 · 仅四人麻将</text>
+  </g>
+
+  <g>
+    <rect x="12" y="52" width="856" height="206" rx="6" fill="none" stroke="#b9b9b9"/>
+    <text x="26" y="48" font-size="12" fill="#2a2a2a" background="#f7f7f7"> ① 输入牌谱 </text>
+
+    <text x="26" y="80" font-size="11" fill="#333">牌谱链接 / UUID</text>
+    <rect x="120" y="66" width="620" height="24" rx="3" fill="#fff" stroke="#b9b9b9"/>
+    <text x="128" y="82" font-size="10.5" fill="#888">https://game.maj-soul.com/1/?paipu=260725-a9b9…_a85666564</text>
+    <rect x="750" y="66" width="104" height="24" rx="3" fill="#efefef" stroke="#adadad"/>
+    <text x="770" y="82" font-size="11" fill="#222">解析链接</text>
+
+    <text x="26" y="108" font-size="10.5" fill="#0a7a52">链接：已识别 UUID 260725-… ｜ 四人麻将</text>
+
+    <rect x="26" y="120" width="118" height="25" rx="3" fill="#efefef" stroke="#adadad"/>
+    <text x="36" y="137" font-size="11" fill="#222">选择牌谱文件…</text>
+    <rect x="152" y="120" width="106" height="25" rx="3" fill="#efefef" stroke="#adadad"/>
+    <text x="161" y="137" font-size="11" fill="#222">从剪贴板导入</text>
+    <rect x="266" y="120" width="80" height="25" rx="3" fill="#efefef" stroke="#adadad"/>
+    <text x="283" y="137" font-size="11" fill="#222">清空输入</text>
+    <text x="26" y="164" font-size="11" fill="#333">当前输入：example_paipu.json（示例牌谱 · 2 局）</text>
+
+    <rect x="24" y="176" width="832" height="72" rx="5" fill="none" stroke="#c9c9c9"/>
+    <text x="34" y="172" font-size="10" fill="#555"> 可选：从已登录网页取数（国服限制第三方登录，转换本身不依赖它） </text>
+    <rect x="34" y="184" width="98" height="24" rx="3" fill="#efefef" stroke="#adadad"/>
+    <text x="43" y="200" font-size="10.5" fill="#222">复制采集脚本</text>
+    <rect x="140" y="184" width="140" height="24" rx="3" fill="#efefef" stroke="#adadad"/>
+    <text x="149" y="200" font-size="10.5" fill="#222">自动采集 (Playwright)</text>
+    <rect x="288" y="184" width="98" height="24" rx="3" fill="#efefef" stroke="#adadad"/>
+    <text x="297" y="200" font-size="10.5" fill="#222">粘贴位置说明</text>
+    <text x="34" y="232" font-size="10" fill="#888">主流程建议直接导入已导出的雀魂牌谱 JSON；采集脚本为辅助路径。</text>
+  </g>
+
+  <g>
+    <rect x="12" y="270" width="856" height="104" rx="6" fill="none" stroke="#b9b9b9"/>
+    <text x="26" y="266" font-size="12" fill="#2a2a2a"> ② 转换选项 </text>
+
+    <rect x="28" y="282" width="13" height="13" rx="2" fill="#fff" stroke="#7a7a7a"/>
+    <path d="M30 289 l3 3 l6 -7" fill="none" stroke="#1a8a5a" stroke-width="2"/>
+    <text x="47" y="293" font-size="11" fill="#222">MJAI NDJSON (.mjson)</text>
+    <rect x="230" y="282" width="13" height="13" rx="2" fill="#fff" stroke="#7a7a7a"/>
+    <path d="M232 289 l3 3 l6 -7" fill="none" stroke="#1a8a5a" stroke-width="2"/>
+    <text x="249" y="293" font-size="11" fill="#222">天凤 tenhou.net/6 (.json)</text>
+    <rect x="452" y="282" width="13" height="13" rx="2" fill="#fff" stroke="#7a7a7a"/>
+    <path d="M454 289 l3 3 l6 -7" fill="none" stroke="#1a8a5a" stroke-width="2"/>
+    <text x="471" y="293" font-size="11" fill="#222">雀魂原生 (.json)</text>
+
+    <text x="28" y="326" font-size="11" fill="#333">主视角</text>
+    <rect x="78" y="312" width="238" height="24" rx="3" fill="#fff" stroke="#b9b9b9"/>
+    <text x="86" y="328" font-size="10.5" fill="#333">全知（推荐，牌谱完整可见）</text>
+    <path d="M300 321 l6 0 l-3 5 z" fill="#555"/>
+    <text x="336" y="326" font-size="11" fill="#333">输出目录</text>
+    <rect x="396" y="312" width="400" height="24" rx="3" fill="#fff" stroke="#b9b9b9"/>
+    <text x="404" y="328" font-size="10.5" fill="#888">E:\ai\mahjong\out</text>
+    <rect x="804" y="312" width="52" height="24" rx="3" fill="#efefef" stroke="#adadad"/>
+    <text x="814" y="328" font-size="11" fill="#222">浏览…</text>
+  </g>
+
+  <g>
+    <rect x="26" y="384" width="104" height="28" rx="4" fill="#e8f0fe" stroke="#7aa4e8"/>
+    <text x="47" y="403" font-size="12" font-weight="bold" fill="#1a56c4">开始转换</text>
+    <rect x="140" y="384" width="104" height="28" rx="4" fill="#efefef" stroke="#adadad"/>
+    <text x="151" y="403" font-size="11" fill="#222">打开输出目录</text>
+    <text x="262" y="403" font-size="11" fill="#0a7a52">✓ 转换完成：2 局 / 20 事件 / 校验通过</text>
+  </g>
+
+  <g>
+    <rect x="12" y="424" width="856" height="330" rx="6" fill="none" stroke="#b9b9b9"/>
+    <text x="26" y="420" font-size="12" fill="#2a2a2a"> ③ 运行日志与结果 </text>
+    <rect x="20" y="436" width="840" height="306" rx="4" fill="#fbfbfb" stroke="#d0d0d0"/>
+    <g font-family="Consolas, monospace" font-size="10.5" fill="#333">
+      <text x="30" y="456">[14:22:05] 就绪。支持三种输出：MJAI / 天凤 tenhou.net/6 / 雀魂原生 JSON。</text>
+      <text x="30" y="474">[14:22:05] 提示：牌谱链接只含对局 ID，数据需从已登录网页或本地导出文件获得；本工具不模拟登录。</text>
+      <text x="30" y="492">[14:22:11] 已导入：samples/example_paipu.json（2 局 · 四人麻将）</text>
+      <text x="30" y="510">[14:22:11] 链接解析：UUID 260725-… ｜ 视角 a85666564（座位 2）</text>
+      <text x="30" y="528">[14:22:12] 解码完成：2 局 / 20 个事件</text>
+      <text x="30" y="546">[14:22:12] 输出 game.mjson：MJAI NDJSON，2 局</text>
+      <text x="30" y="564">[14:22:12] 输出 tenhou6.json：天凤 17 槽格式，2 局</text>
+      <text x="30" y="582">[14:22:12] 输出 native.json：雀魂原生无损结构</text>
+      <text x="30" y="600">[14:22:12] 输出 meta.json：玩家 / 局数 / 最终点数 / 校验提示</text>
+      <text x="30" y="618" fill="#0a7a52">[14:22:12] 校验通过：事件合法 · 手牌 13 张 · 点数守恒</text>
+      <text x="30" y="636" fill="#0a7a52">[14:22:12] ✓ 全部完成，文件已写入输出目录。</text>
+    </g>
+  </g>
+</svg>

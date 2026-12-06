@@ -1,0 +1,515 @@
+{
+  "head": {
+    "uuid": "261204-d410c4f0-51b7-48d2-865e-f99b104c1a51",
+    "start_time": 1700000000,
+    "end_time": 1700001500,
+    "accounts": [
+      {
+        "account_id": 1001,
+        "seat": 0,
+        "nickname": "东家"
+      },
+      {
+        "account_id": 1002,
+        "seat": 1,
+        "nickname": "南家"
+      },
+      {
+        "account_id": 1003,
+        "seat": 2,
+        "nickname": "西家"
+      },
+      {
+        "account_id": 1004,
+        "seat": 3,
+        "nickname": "北家"
+      }
+    ],
+    "config": {
+      "category": 2,
+      "mode": {
+        "mode": 2
+      },
+      "meta": {
+        "mode_id": 12
+      }
+    },
+    "result": {
+      "players": [
+        {
+          "seat": 1,
+          "part_point_1": 28900
+        },
+        {
+          "seat": 0,
+          "part_point_1": 21100
+        },
+        {
+          "seat": 2,
+          "part_point_1": 25000
+        },
+        {
+          "seat": 3,
+          "part_point_1": 25000
+        }
+      ]
+    }
+  },
+  "data": {
+    "name": ".lq.GameDetailRecords",
+    "data": {
+      "version": 210715,
+      "actions": [
+        {
+          "passed": 1,
+          "type": 1,
+          "result": {
+            "name": ".lq.RecordNewRound",
+            "data": {
+              "chang": 0,
+              "ju": 0,
+              "ben": 0,
+              "scores": [
+                25000,
+                25000,
+                25000,
+                25000
+              ],
+              "liqibang": 0,
+              "doras": [
+                "1m"
+              ],
+              "tiles0": [
+                "2m",
+                "4m",
+                "8m",
+                "8m",
+                "4p",
+                "8p",
+                "1s",
+                "3s",
+                "4s",
+                "6s",
+                "9s",
+                "1z",
+                "1z",
+                "3z"
+              ],
+              "tiles1": [
+                "3m",
+                "5m",
+                "6m",
+                "1p",
+                "1p",
+                "2p",
+                "6p",
+                "1s",
+                "5s",
+                "6s",
+                "2z",
+                "5z",
+                "6z"
+              ],
+              "tiles2": [
+                "1m",
+                "3m",
+                "4m",
+                "0m",
+                "5m",
+                "6m",
+                "7m",
+                "8p",
+                "8p",
+                "4s",
+                "0s",
+                "1z",
+                "3z"
+              ],
+              "tiles3": [
+                "4m",
+                "7m",
+                "7m",
+                "8m",
+                "5p",
+                "6p",
+                "6p",
+                "1s",
+                "7s",
+                "9s",
+                "6z",
+                "6z",
+                "7z"
+              ],
+              "operation": {
+                "seat": 0
+              },
+              "left_tile_count": 69
+            }
+          }
+        },
+        {
+          "passed": 1,
+          "type": 1,
+          "result": {
+            "name": ".lq.RecordDealTile",
+            "data": {
+              "seat": 1,
+              "tile": "5p",
+              "left_tile_count": 68
+            }
+          }
+        },
+        {
+          "passed": 1,
+          "type": 1,
+          "result": {
+            "name": ".lq.RecordDiscardTile",
+            "data": {
+              "seat": 1,
+              "tile": "5p",
+              "moqie": true
+            }
+          }
+        },
+        {
+          "passed": 1,
+          "type": 1,
+          "result": {
+            "name": ".lq.RecordDealTile",
+            "data": {
+              "seat": 2,
+              "tile": "3z",
+              "left_tile_count": 67
+            }
+          }
+        },
+        {
+          "passed": 1,
+          "type": 1,
+          "result": {
+            "name": ".lq.RecordDiscardTile",
+            "data": {
+              "seat": 2,
+              "tile": "3z",
+              "moqie": true
+            }
+          }
+        },
+        {
+          "passed": 1,
+          "type": 1,
+          "result": {
+            "name": ".lq.RecordChiPengGang",
+            "data": {
+              "seat": 3,
+              "type": 0,
+              "tiles": [
+                "2p",
+                "3p",
+                "4p"
+              ],
+              "froms": [
+                3,
+                3,
+                2
+              ]
+            }
+          }
+        },
+        {
+          "passed": 1,
+          "type": 1,
+          "result": {
+            "name": ".lq.RecordDiscardTile",
+            "data": {
+              "seat": 3,
+              "tile": "9m",
+              "moqie": false
+            }
+          }
+        },
+        {
+          "passed": 1,
+          "type": 1,
+          "result": {
+            "name": ".lq.RecordDealTile",
+            "data": {
+              "seat": 3,
+              "tile": "7s",
+              "left_tile_count": 65
+            }
+          }
+        },
+        {
+          "passed": 1,
+          "type": 1,
+          "result": {
+            "name": ".lq.RecordDiscardTile",
+            "data": {
+              "seat": 3,
+              "tile": "7s",
+              "moqie": true,
+              "is_liqi": true
+            }
+          }
+        },
+        {
+          "passed": 1,
+          "type": 1,
+          "result": {
+            "name": ".lq.RecordAnGangAddGang",
+            "data": {
+              "seat": 0,
+              "type": 2,
+              "tiles": "1z",
+              "doras": [
+                "1m",
+                "5s"
+              ]
+            }
+          }
+        },
+        {
+          "passed": 1,
+          "type": 1,
+          "result": {
+            "name": ".lq.RecordDealTile",
+            "data": {
+              "seat": 0,
+              "tile": "6p",
+              "left_tile_count": 63,
+              "doras": [
+                "1m",
+                "5s"
+              ]
+            }
+          }
+        },
+        {
+          "passed": 1,
+          "type": 1,
+          "result": {
+            "name": ".lq.RecordDiscardTile",
+            "data": {
+              "seat": 0,
+              "tile": "6p",
+              "moqie": true
+            }
+          }
+        },
+        {
+          "passed": 1,
+          "type": 1,
+          "result": {
+            "name": ".lq.RecordHule",
+            "data": {
+              "hules": [
+                {
+                  "seat": 1,
+                  "hu_tile": "3p",
+                  "zimo": false,
+                  "qinjia": false,
+                  "hand": [
+                    "3m",
+                    "5m",
+                    "6m",
+                    "1p",
+                    "1p",
+                    "2p",
+                    "6p",
+                    "1s",
+                    "5s",
+                    "6s",
+                    "2z",
+                    "5z",
+                    "6z"
+                  ],
+                  "fu": 30,
+                  "point_rong": 3900,
+                  "fans": [
+                    {
+                      "name": "立直",
+                      "val": 1,
+                      "id": 1
+                    },
+                    {
+                      "name": "断幺九",
+                      "val": 1,
+                      "id": 2
+                    }
+                  ]
+                }
+              ],
+              "old_scores": [
+                25000,
+                25000,
+                25000,
+                25000
+              ],
+              "delta_scores": [
+                -3900,
+                3900,
+                0,
+                0
+              ],
+              "scores": [
+                21100,
+                28900,
+                25000,
+                25000
+              ]
+            }
+          }
+        },
+        {
+          "passed": 1,
+          "type": 1,
+          "result": {
+            "name": ".lq.RecordNewRound",
+            "data": {
+              "chang": 0,
+              "ju": 1,
+              "ben": 1,
+              "scores": [
+                21100,
+                28900,
+                25000,
+                25000
+              ],
+              "liqibang": 0,
+              "doras": [
+                "9p"
+              ],
+              "tiles0": [
+                "2m",
+                "4m",
+                "8m",
+                "8m",
+                "4p",
+                "8p",
+                "1s",
+                "3s",
+                "4s",
+                "6s",
+                "9s",
+                "1z",
+                "1z",
+                "3z"
+              ],
+              "tiles1": [
+                "3m",
+                "5m",
+                "6m",
+                "1p",
+                "1p",
+                "2p",
+                "6p",
+                "1s",
+                "5s",
+                "6s",
+                "2z",
+                "5z",
+                "6z",
+                "9p"
+              ],
+              "tiles2": [
+                "1m",
+                "3m",
+                "4m",
+                "0m",
+                "5m",
+                "6m",
+                "7m",
+                "8p",
+                "8p",
+                "4s",
+                "0s",
+                "1z",
+                "3z"
+              ],
+              "tiles3": [
+                "4m",
+                "7m",
+                "7m",
+                "8m",
+                "5p",
+                "6p",
+                "6p",
+                "1s",
+                "7s",
+                "9s",
+                "6z",
+                "6z",
+                "7z"
+              ],
+              "operation": {
+                "seat": 1
+              },
+              "left_tile_count": 69
+            }
+          }
+        },
+        {
+          "passed": 1,
+          "type": 1,
+          "result": {
+            "name": ".lq.RecordDealTile",
+            "data": {
+              "seat": 2,
+              "tile": "2s",
+              "left_tile_count": 68
+            }
+          }
+        },
+        {
+          "passed": 1,
+          "type": 1,
+          "result": {
+            "name": ".lq.RecordDiscardTile",
+            "data": {
+              "seat": 2,
+              "tile": "2s",
+              "moqie": true
+            }
+          }
+        },
+        {
+          "passed": 1,
+          "type": 1,
+          "result": {
+            "name": ".lq.RecordNoTile",
+            "data": {
+              "players": [
+                {
+                  "tingpai": true
+                },
+                {
+                  "tingpai": false
+                },
+                {
+                  "tingpai": true
+                },
+                {
+                  "tingpai": false
+                }
+              ],
+              "scores": [
+                {
+                  "seat": 0,
+                  "delta_scores": [
+                    1000,
+                    -3000,
+                    1000,
+                    1000
+                  ]
+                }
+              ],
+              "gameend": true
+            }
+          }
+        }
+      ],
+      "records": []
+    }
+  }
+}

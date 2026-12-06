@@ -1,0 +1,44 @@
+# ============================================================
+# 雀魂牌谱转换工具 — Git 忽略规则
+# 原则：仓库只存「源码 + 协议描述符 + 测试 + 示例 + 文档」
+# ============================================================
+
+# --- Python 运行时 / 虚拟环境（体积大，且可由系统 Python 重建） ---
+.venv/
+runtime/
+venv/
+env/
+ENV/
+
+# --- Python 缓存与编译产物 ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# --- 运行产物（含个人牌谱数据，不入库） ---
+out/
+logs/
+*.log
+browser_profile/
+paipu_cache/
+
+# --- 本地配置（含个人链接、路径、偏好） ---
+config.json
+settings.json
+
+# --- 编辑器 / 操作系统杂项 ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+
+# --- 项目内部资料（工作日志、临时截图） ---
+.workbuddy/
+gui_preview.png
